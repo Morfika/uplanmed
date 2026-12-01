@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/respuestas",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/respuestas/",
+      "destination": "/index.html"
+    }
+  ]
+}
